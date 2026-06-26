@@ -1,0 +1,30 @@
+# suitepedia.com
+
+> A technical knowledge base for Oracle NetSuite — practical, field-tested writeups on CRM, Suite Analytics, planning, procurement, SuiteCommerce, and ERP architecture by Sagar Gupta, ERP Implementation Leader and Forbes Tech Council member.
+
+## Pages
+
+- [Home](/): Latest, trending, and featured NetSuite articles.
+- [Featured](/featured): Hand-picked deep-dives on the most important NetSuite and ERP topics.
+- [About](/about): About Sagar Gupta and the mission of suitepedia.com.
+- [Press](/press): Press, speaking engagements, and recognition.
+
+## Categories
+
+- [Basics](/category/basics): NetSuite fundamentals.
+- [CRM](/category/crm): NetSuite CRM configuration and workflows.
+- [Suite Analytics](/category/suite-analytics): Reporting, datasets, and workbooks.
+- [Order Management](/category/order-management): Sales orders, fulfillment, and returns.
+- [Planning and Budgeting](/category/planning-and-budgeting): NSPB and forecasting.
+- [SuiteCommerce](/category/suitecommerce): Storefront and headless commerce.
+- [SuitePeople](/category/suitepeople-workforce-management): HR and workforce management.
+- [Strategic Procurement](/category/strategic-procurement): Vendor management and sourcing.
+- [AI in NetSuite](/category/ai-in-netsuite): NetSuite AI capabilities and integrations.
+- [SuiteWorld 2025](/category/suiteworld-2025): Coverage of SuiteWorld 2025.
+- [SuiteWorld 2024](/category/suiteworld-2024): Coverage of SuiteWorld 2024.
+- [Press Release](/category/press-release): Company and product announcements.
+
+## Optional
+
+- [Privacy](/privacy)
+- [Terms](/terms)

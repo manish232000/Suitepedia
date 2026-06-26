@@ -1,0 +1,202 @@
+/* Fonts loaded via <link rel="stylesheet"> in index.html for better LCP */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Cloud White palette */
+    --background: 210 25% 99%;          /* #fafbfc */
+    --foreground: 222 25% 12%;          /* near-black ink */
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 25% 12%;
+
+    --primary: 217 91% 60%;             /* #3b82f6 accent blue */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 213 27% 94%;           /* #e8ecf1 */
+    --secondary-foreground: 222 25% 12%;
+
+    --muted: 213 27% 94%;
+    --muted-foreground: 215 19% 38%;    /* slate, AA-compliant on light bg */
+
+    --accent: 217 91% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 24% 91%;
+    --input: 215 24% 91%;
+    --ring: 217 91% 60%;
+
+    --radius: 0.5rem;
+
+    /* Semantic helpers */
+    --ink: 222 25% 12%;
+    --ink-muted: 215 16% 47%;
+    --rule: 215 24% 91%;
+    --surface: 210 25% 99%;
+    --surface-2: 213 27% 96%;
+    --brand: 217 91% 60%;
+    --brand-soft: 217 91% 95%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-feature-settings: "ss01";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+
+  ::selection {
+    background: hsl(var(--brand) / 0.2);
+  }
+}
+
+@layer components {
+  .container-blog {
+    @apply mx-auto w-full max-w-7xl px-4 md:px-8;
+  }
+
+  .container-reading {
+    @apply mx-auto w-full max-w-3xl px-4 md:px-8;
+  }
+
+  /* Mono label like terminal prompt */
+  .mono-label {
+    @apply font-heading text-[11px] uppercase tracking-[0.14em] text-muted-foreground;
+  }
+
+  .tag-chip {
+    @apply inline-flex items-center gap-1 rounded-md border border-border bg-card px-2 py-0.5 text-[11px] font-heading font-medium text-muted-foreground hover:text-primary hover:border-primary/40 transition-colors;
+  }
+
+  .tag-chip-solid {
+    @apply inline-flex items-center gap-1 rounded-md bg-primary/10 px-2 py-0.5 text-[11px] font-heading font-semibold text-primary;
+  }
+
+  .feed-card {
+    @apply relative flex gap-5 border-b border-border py-7 transition-colors;
+  }
+
+  .feed-card:hover .feed-title {
+    @apply text-primary;
+  }
+
+  .feed-title {
+    @apply font-heading text-lg md:text-xl font-bold text-foreground leading-snug transition-colors;
+  }
+
+  .nav-link {
+    @apply text-sm font-body text-muted-foreground hover:text-foreground transition-colors;
+  }
+
+  .nav-link-active {
+    @apply text-foreground font-semibold;
+  }
+
+  .sidebar-link {
+    @apply flex items-center justify-between gap-2 rounded-md px-3 py-2 text-sm font-body text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors;
+  }
+
+  .sidebar-link-active {
+    @apply bg-secondary text-foreground font-semibold border-l-2 border-primary rounded-l-none;
+  }
+
+  .prose-callout {
+    @apply rounded-md border border-border bg-card p-5;
+  }
+}
+
+@layer components {
+  .article-content {
+    @apply text-foreground leading-relaxed;
+  }
+  .article-content > * + * {
+    @apply mt-5;
+  }
+  .article-content p {
+    @apply text-[17px] text-foreground/85 leading-[1.75];
+  }
+  .article-content h2 {
+    @apply font-heading text-2xl md:text-[28px] font-bold text-foreground mt-14 mb-3 leading-tight tracking-tight;
+  }
+  .article-content h2::before {
+    content: "# ";
+    @apply text-primary/60 font-heading;
+  }
+  .article-content h3 {
+    @apply font-heading text-xl font-semibold text-foreground mt-10 mb-2;
+  }
+  .article-content h3::before {
+    content: "## ";
+    @apply text-primary/50 font-heading;
+  }
+  .article-content h4 {
+    @apply font-heading text-lg font-semibold text-foreground mt-8 mb-2;
+  }
+  .article-content ul, .article-content ol {
+    @apply pl-6 space-y-2;
+  }
+  .article-content ul { @apply list-disc marker:text-primary/50; }
+  .article-content ol { @apply list-decimal marker:text-primary/50; }
+  .article-content li {
+    @apply text-[17px] text-foreground/85 leading-[1.7];
+  }
+  .article-content a {
+    @apply text-primary underline decoration-primary/30 decoration-2 underline-offset-[3px] hover:decoration-primary transition;
+  }
+  .article-content strong { @apply font-semibold text-foreground; }
+  .article-content blockquote {
+    @apply border-l-4 border-primary pl-5 italic text-foreground/80 my-8 bg-secondary/40 py-4 pr-4 rounded-r-md;
+  }
+  .article-content img {
+    @apply rounded-md my-8 w-full h-auto border border-border;
+  }
+  .article-content table {
+    @apply w-full my-8 border-collapse text-sm;
+  }
+  .article-content th, .article-content td {
+    @apply border border-border px-3 py-2 text-left;
+  }
+  .article-content th {
+    @apply bg-secondary font-heading font-semibold;
+  }
+  .article-content code {
+    @apply font-heading text-[14px] bg-secondary px-1.5 py-0.5 rounded text-foreground;
+  }
+  .article-content pre {
+    @apply font-heading text-[13px] bg-foreground text-background p-4 rounded-md overflow-x-auto my-6;
+  }
+  .article-content pre code {
+    @apply bg-transparent text-background p-0;
+  }
+  .article-content figure { @apply my-8; }
+}
